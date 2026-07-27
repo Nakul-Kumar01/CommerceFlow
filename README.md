@@ -1,4 +1,4 @@
-<div align="center" width="100px">
+<!-- <div align="center" width="100px">
 
  <picture>
    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/76e3079f-696a-4fcd-8658-89739647090b">
@@ -57,7 +57,7 @@
  <a href="https://saleor.io/discord">
    <img src="https://img.shields.io/discord/864066819866624010"  alt="Discord" >
  </a>
-</div>
+</div> -->
 
 ## Table of Contents
 
@@ -125,7 +125,7 @@ you need to collaborate with other developers, or you have non-trivial requireme
 - **Apps**: Extend dashboard via iframe with any web stack.
 
 ![Saleor Dashboard - Modern UI for managing your e-commerce](https://user-images.githubusercontent.com/9268745/224249510-d3c7658e-6d5c-42c5-b4fb-93eaf65a5335.png)
-
+<!-- 
 ## Installation
 
 [See the Saleor docs](https://docs.saleor.io/setup/docker-compose) for step-by-step installation and deployment instructions. For local development without Docker, follow our [Contributing Guide](./CONTRIBUTING.md).
@@ -193,4 +193,4 @@ Disclaimer: Everything you see here is open and free to use as long as you compl
 
 #### Crafted with ❤️ by [Saleor Commerce](https://saleor.io)
 
-<hello@saleor.io>
+<hello@saleor.io> -->
